@@ -24,7 +24,7 @@
     "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
     "naive-ui": "^2.45.3",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.2",
     "vite": "^8.4.3",
     "vite-plugin-compression": "^0.5.1",
     "vite-plugin-vue-devtools": "^8.2.1",
