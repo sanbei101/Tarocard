@@ -18,8 +18,8 @@ importers:
         specifier: ^1.0.0
         version: 1.0.0(vue@3.5.26(typescript@7.1.2))
       openai:
-        specifier: ^7.74.1
-        version: 7.74.1
+        specifier: ^7.77.0
+        version: 7.77.0
       pinia:
         specifier: ^3.0.4
         version: 3.0.4(typescript@7.1.2)(vue@3.5.26(typescript@7.1.2))
@@ -1341,8 +1341,8 @@ packages:
     resolution: {integrity: sha512-smsWv2LzFjP03xmvFoJ331ss6h+jixfA4UUV/Bsiyuu4YJPfN+FIQGOIiv4w9/+MoHkfkJ22UIaQWRVFRfH6Vw==}
     engines: {node: '>=20'}
 
-  openai@7.74.1:
-    resolution: {integrity: sha512-2XXU2YPPmhc9MxX6C9qmQa7WjhbTRjh3Ix1j70Etcng51iwXu3G85NT5xLgfQq+vugkn4MZd66T0kUA8cgdxFA==}
+  openai@7.77.0:
+    resolution: {integrity: sha512-+AIX9mYIEaI8aFPf7F9CMKgPUuvMYz1GknTiNb37+gXYrXy7R1eKCCKzGayFoFNnpqYIqhmMW0t2X4qI1+DDTQ==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -2885,7 +2885,7 @@ snapshots:
       powershell-utils: 0.1.0
       wsl-utils: 0.3.1
 
-  openai@7.74.1: {}
+  openai@7.77.0: {}
 
   path-browserify@1.0.1: {}
 
